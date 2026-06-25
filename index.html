@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ainn Finance Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <header>
+      <h1>💳 Ainn Banking Dashboard</h1>
+      <p>Your money, but make it aesthetic</p>
+    </header>
+
+    <div class="cards">
+      <div class="card debt">
+        <h3>Total Debt</h3>
+        <p>RM <span id="totalDebt">0.00</span></p>
+      </div>
+
+      <div class="card savings">
+        <h3>Total Savings</h3>
+        <p>RM <span id="totalSavings">0.00</span></p>
+      </div>
+
+      <div class="card net">
+        <h3>Net Balance</h3>
+        <p>RM <span id="netBalance">0.00</span></p>
+      </div>
+    </div>
+
+    <div class="input-area">
+
+      <div class="box">
+        <h2>➖ Add Debt</h2>
+        <div class="input-group">
+          <input id="debtName" placeholder="Debt name">
+          <input id="debtAmount" type="number" placeholder="Amount">
+        </div>
+        <button class="btn-debt" onclick="addDebt()">Add Debt</button>
+      </div>
+
+      <div class="box">
+        <h2>➕ Add Savings</h2>
+        <div class="input-group">
+          <input id="saveName" placeholder="Savings name">
+          <input id="saveAmount" type="number" placeholder="Amount">
+        </div>
+        <button class="btn-savings" onclick="addSavings()">Add Savings</button>
+      </div>
+
+    </div>
+
+    <div class="lists">
+
+      <div class="list-box">
+        <h3>📉 Debt List</h3>
+        <ul id="debtList"></ul>
+      </div>
+
+      <div class="list-box">
+        <h3>📈 Savings List</h3>
+        <ul id="savingsList"></ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
